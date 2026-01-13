@@ -1,5 +1,4 @@
-# Mehdi-Nawaz
-Tracking an Object In Self Recorded Video
+
 # Hi 👋 I'm Mehdi Nawaz
 
 🎯 Python Developer | Data Analyst | Machine Learning Enthusiast  
